@@ -1,0 +1,10 @@
+mediapipe
+numpy
+opencv-python
+scikit-learn
+joblib
+pandas
+pyttsx3
+SpeechRecognition
+PyAudio
+sounddevice

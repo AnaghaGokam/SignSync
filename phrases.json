@@ -1,0 +1,56 @@
+{
+  "templates": [
+    { "category": "medical", "sequence": ["I", "GO", "HOSPITAL"], "sentence": "I need to go to the hospital." },
+    { "category": "medical", "sequence": ["I", "NEED", "DOCTOR"], "sentence": "I need a doctor." },
+    { "category": "medical", "sequence": ["I", "NEED", "MEDICINE"], "sentence": "I need medicine." },
+    { "category": "medical", "sequence": ["I", "FEEL", "PAIN"], "sentence": "I am in pain." },
+    { "category": "medical", "sequence": ["I", "NEED", "WATER"], "sentence": "I need water." },
+
+    { "category": "emergency_context", "sequence": ["I", "NEED", "HELP"], "sentence": "I need help." },
+    { "category": "emergency_context", "sequence": ["CALL", "POLICE"], "sentence": "Please call the police." },
+    { "category": "emergency_context", "sequence": ["CALL", "AMBULANCE"], "sentence": "Please call an ambulance." },
+
+    { "category": "home", "sequence": ["I", "GO", "HOME"], "sentence": "I am going home." },
+    { "category": "home", "sequence": ["I", "WANT", "SLEEP"], "sentence": "I want to sleep." },
+    { "category": "home", "sequence": ["WHERE", "RESTROOM"], "sentence": "Where is the restroom?" },
+
+    { "category": "college", "sequence": ["I", "GO", "SCHOOL"], "sentence": "I am going to school." },
+    { "category": "college", "sequence": ["I", "NEED", "BOOK"], "sentence": "I need a book." },
+    { "category": "college", "sequence": ["WHAT", "TIME", "CLASS"], "sentence": "What time is class?" },
+
+    { "category": "banking", "sequence": ["I", "NEED", "MONEY"], "sentence": "I need money." },
+    { "category": "banking", "sequence": ["WHERE", "BANK"], "sentence": "Where is the bank?" },
+    { "category": "banking", "sequence": ["I", "WANT", "ACCOUNT"], "sentence": "I want to open an account." },
+
+    { "category": "shopping", "sequence": ["I", "WANT", "BUY"], "sentence": "I want to buy this." },
+    { "category": "shopping", "sequence": ["HOW", "MUCH"], "sentence": "How much does this cost?" },
+    { "category": "shopping", "sequence": ["I", "NEED", "FOOD"], "sentence": "I need food." },
+
+    { "category": "travel", "sequence": ["I", "NEED", "TICKET"], "sentence": "I need a ticket." },
+    { "category": "travel", "sequence": ["WHERE", "TRAIN"], "sentence": "Where is the train?" },
+    { "category": "travel", "sequence": ["WHERE", "BUS"], "sentence": "Where is the bus?" },
+    { "category": "travel", "sequence": ["WHAT", "TIME"], "sentence": "What time is it?" },
+
+    { "category": "general", "sequence": ["HELLO"], "sentence": "Hello." },
+    { "category": "general", "sequence": ["GOODBYE"], "sentence": "Goodbye." },
+    { "category": "general", "sequence": ["THANK", "YOU"], "sentence": "Thank you." },
+    { "category": "general", "sequence": ["SORRY"], "sentence": "I am sorry." },
+    { "category": "general", "sequence": ["PLEASE"], "sentence": "Please." },
+    { "category": "general", "sequence": ["YES"], "sentence": "Yes." },
+    { "category": "general", "sequence": ["NO"], "sentence": "No." },
+    { "category": "general", "sequence": ["I", "AM", "FINE"], "sentence": "I am fine." },
+    { "category": "general", "sequence": ["MY", "NAME"], "sentence": "My name is..." },
+    { "category": "general", "sequence": ["I", "UNDERSTAND"], "sentence": "I understand." },
+    { "category": "general", "sequence": ["I", "NOT", "UNDERSTAND"], "sentence": "I do not understand." }
+  ],
+
+  "emergency": {
+    "HELP": "EMERGENCY: User needs immediate assistance.",
+    "AMBULANCE": "EMERGENCY: User needs an ambulance.",
+    "POLICE": "EMERGENCY: User needs police assistance.",
+    "FIRE": "EMERGENCY: There is a fire, evacuate immediately.",
+    "DOCTOR": "EMERGENCY: User needs a doctor urgently."
+  },
+
+  "notes": "The 'category' field on each template is metadata only (used for organizing your recording plan and demo, e.g. showing category buttons at the booth) -- sentence_assembly.py ignores it and only reads 'sequence' and 'sentence'. Vocabulary needed across all templates: I, YOU, GO, NEED, WANT, HELP, FEEL, PAIN, WATER, FOOD, MONEY, BUY, HOW, MUCH, TICKET, TRAIN, BUS, SCHOOL, BOOK, CLASS, BANK, ACCOUNT, HOME, SLEEP, RESTROOM, HOSPITAL, DOCTOR, MEDICINE, TIME, WHAT, WHERE, CALL, POLICE, AMBULANCE, FIRE, HELLO, GOODBYE, THANK, SORRY, PLEASE, YES, NO, AM, FINE, MY, NAME, UNDERSTAND, NOT -- roughly 45 unique signs. Check which of these have natural ONE-HANDED ISL forms and prefer those where possible; two-handed signs take longer to record reliably and roughly double the feature vector for that sign."
+}
